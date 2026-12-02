@@ -1,0 +1,4 @@
+# Compiled C programs
+*.exe
+*.out
+sum_even_odd
